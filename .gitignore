@@ -1,0 +1,9 @@
+# MySQL data
+db-data/
+
+# OS files
+.DS_Store
+
+# IDE files
+*.iml
+
